@@ -8,3 +8,6 @@ To make things simpler and easier, the spellbook doesn't use any database itself
 .config/credentials.json   
 ```
 
+Working with these files, we managed to avoid some lines of code, unnecessary consumption of resources and setup is simpler.
+
+For the current context of Spellbook this works well, but perhaps in the future it will be necessary to adopt another solution.
