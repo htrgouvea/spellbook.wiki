@@ -1,1 +1,1 @@
-TBD
+This manual aims to illustrate/exemplify how a common user (Pentesters/Red Teamers) can make use of the spellbook, if you want to have a more advanced understanding of it or develop new features, we have a wiki focused on this topic: [Developer Guide](/htrgouvea/spellbook/wiki/Developer_Guide)
