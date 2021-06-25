@@ -1,3 +1,7 @@
+### Introduction
+
+This manual aims to illustrate/exemplify how a low level user (Developers / Security Researchers) can make use of the spellbook, if you want to have a simple understanding of it we have a wiki focused on this topic: [User Guide](/htrgouvea/spellbook/wiki/User-Guide)
+
 ### Developing new modules
 
 You need to specify your module in the list of Spellbook modules, present in: .config/modules.json; Just copy the last block of the json and insert the information of the new module;
